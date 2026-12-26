@@ -10,8 +10,8 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/*", "!/assets/*"]
   },
-  "d1_databases": [{ "binding": "DB", "database_name": "cf-faka" }],
-  "kv_namespaces": [{ "binding": "KV" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "cf-faka", "database_id": "9b825f16-0b2f-404c-b04c-ae2bc16e54f9" }],
+  "kv_namespaces": [{ "binding": "KV", "id": "f768209f5c0249ca9758874a30d11a77" }],
   "triggers": { "crons": ["*/5 * * * *"] },
   "observability": { "enabled": true }
 }
